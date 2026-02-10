@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+
+    <style>
+        .box{
+            width:300px;
+            height: 300px;
+            border:3px solid steelblue;
+        }
+
+        #box-1{
+            overflow: hidden;
+        }
+
+        #box-2{
+            overflow: scroll;
+            overflow-x:hidden; /*স্ক্রলবার X অক্ষ বরাবর হিডেন থাকবে।*/
+        }
+
+        #box-3{
+            overflow-y:auto; /*লাগলে স্ক্রলবার আসবে না লাগলে আসবে না।*/
+        }
+
+        .dedication{
+            width:200px;
+            white-space: nowrap;
+        }
+
+        .dedication-1{
+            width:200px;
+            white-space: nowrap;
+            border:1px solid orange;
+            overflow: hidden;
+        }
+
+        .dedication-2{
+            width:200px;
+            white-space: nowrap;
+            border:1px solid orange;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <h4>Example-1: Text No Wrap</h4>
+        <p class="dedication">
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+        </p>
+
+        <h4>Example-2: Overflow hidden</h4>
+        <p class="dedication-1">
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+        </p>
+
+        <h4>Example-3: Text ellipsis</h4>
+        <p class="dedication-2" title="investing at least 6 hours every single....">
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+            I am a serious learner. I am investing at least 6 hours every single day. No gap 
+            at all.
+        </p>
+    </header>
+
+    <section>
+          <div id="box-1" class="box">
+            <h3>My TExt Box 1</h3>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo, nostrum vel. Quos nostrum rem explicabo dicta aliquid quidem sint porro tempora sequi atque libero, perferendis reiciendis harum quibusdam, optio tenetur quas voluptas voluptates quasi tempore, excepturi fugiat ipsa molestias fuga. Officiis nesciunt dolorum molestiae, dolore voluptatum, cumque explicabo ipsa fugiat, minus laborum necessitatibus voluptatem aperiam voluptates soluta in. Cupiditate nesciunt beatae earum aperiam perspiciatis aliquam tenetur quae? Facilis distinctio voluptas debitis doloribus, suscipit repudiandae nesciunt necessitatibus corrupti beatae, fuga quis modi officia neque vel sapiente corporis, expedita cum dolore animi quia illum quisquam voluptatum tempore ullam. Numquam, aut eum. Laborum, est consequuntur. Minima perspiciatis dolorem natus quaerat vero. Iusto exercitationem cupiditate provident id beatae iste, fugiat esse ad repellendus quos error perferendis voluptates! Ut maxime aut numquam. Ipsam suscipit architecto quae maxime cum alias eveniet autem quia dignissimos rem aut, blanditiis officiis odit soluta fugiat repellat. Alias iusto maiores totam a, veniam, consequuntur harum vel impedit quis ad doloremque cum molestias illo in. Tempore exercitationem sunt magnam incidunt deserunt, amet vel voluptatibus doloribus laboriosam repellendus dolorem error voluptate nihil, vitae autem debitis! Eveniet, incidunt sed asperiores deleniti quas minus quo quos nesciunt consequuntur ab cum vel facere quae, perspiciatis quidem?
+            </p>
+          </div>
+
+          <div id="box-2" class="box">
+            <h3>My TExt Box 2</h3>
+            <p>
+                Excepturi dolorem tenetur, vitae eaque atque consectetur perspiciatis sapiente eius corporis voluptates recusandae tempore inventore quisquam nostrum iste. Reprehenderit, ab? Dolores sequi quidem odit nesciunt asperiores recusandae, quae fugiat consequatur sed nisi magnam labore hic pariatur, rerum exercitationem commodi dicta laborum distinctio laudantium autem vitae? Nihil dolorem hic reiciendis a. Quibusdam, assumenda officia est dolorem in fugit, quos repellat voluptatibus doloremque, voluptas officiis! Odio sapiente voluptate ipsa reiciendis. Sapiente sequi omnis unde laborum tempora debitis iure sed, neque amet earum alias asperiores beatae et numquam, eos dolorum eveniet at nulla quasi. Necessitatibus, cupiditate sequi laudantium unde beatae placeat et incidunt nostrum tempore assumenda doloremque nihil hic atque aliquam porro dicta error nulla velit voluptatum blanditiis reprehenderit sunt. Doloremque voluptatem, totam omnis reiciendis, culpa ex nobis aliquam ipsa fugit expedita sed, iste at? Repellendus consequuntur nulla ab eum tempora reiciendis excepturi adipisci non accusamus aliquam velit atque laboriosam laudantium veniam, harum amet sapiente itaque facilis. Et dolorem praesentium quasi obcaecati, eius nemo inventore dignissimos hic, quae quia, exercitationem veritatis! Sed quam voluptate omnis inventore. Similique ipsam cupiditate minus, sequi dolores fugiat? Fuga atque alias porro consequuntur rerum quo sit et laudantium maxime fugit tempora, perspiciatis unde consectetur! Maxime facilis voluptate perferendis.
+            </p>
+          </div>
+
+          <div id="box-3" class="box">
+            <h3>Text Box 3</h3>
+            <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laborum expedita cumque excepturi laboriosam repudiandae doloremque veniam itaque eius est molestias ea amet tempore, repellat iure, numquam accusamus dolor distinctio quisquam commodi quia dolorem. 
+            </p>
+          </div>
+    </section>
+
+</body>
+</html>
