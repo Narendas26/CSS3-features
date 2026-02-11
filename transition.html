@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        .box{
+            width:100px;
+            height: 100px;
+            border:2px solid tomato;
+            background-color: palevioletred;
+
+            /* transition system: property name | duration | easing function | delay */
+            transition: width 2s linear 0s;
+        }
+
+        .box:hover{
+            width:400px;   
+        }
+
+        .box-1{
+            width:100px;
+            height: 100px;
+            border:2px solid tomato;
+            background-color: palevioletred;
+
+            /* transition system: property name | duration | easing function | delay */
+            transition: width 2s linear 0s, background-color 1s linear 0s;
+        }
+
+        .box-1:hover{
+            width:400px;   
+            background-color: aqua;
+        }
+
+        .box-2{
+            width:100px;
+            height: 100px;
+            border:2px solid tomato;
+            background-color: palevioletred;
+
+            /* transition system: property name | duration | easing function | delay */
+            transition: transform 1s ease-in 0s;
+        }
+
+        .box-2:hover{
+           transform: rotate(45deg) scale(1.25);
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <ul>
+        <li>Transform: Change the shape . This is the style property name</li>
+        <li>Traslate: It is a value of transform. This means you move either x or y axis or both.</li>
+        <li>Transition: How long it will take to do the change of the shape or color</li>
+    </ul>
+
+    <h2>Example 1: transition system: property name(width) | duration(2s) | easing function(linear) | delay(1s)  </h2>
+    <div class="box">box 1</div>
+    <div class="box">box 2</div>
+    <div class="box">box 3</div>
+
+
+    <h2>Example 2: transition system: property name(width) | duration(2s) | easing function(linear) | delay(1s),  property name(background-color | duration(2s) | easing function(linear) | delay(1s)</h2>
+    <div class="box-1">box 1</div>
+    <div class="box-1">box 2</div>
+    <div class="box-1">box 3</div>
+
+    <h2>Example 3: transition system: property name(transform: rotate, scale) | duration(1s) | easing function(ease-in) | delay(1s)  </h2>
+    <div class="box-2">box 1</div>
+    <div class="box-2">box 2</div>
+    <div class="box-2">box 3</div>
+</body>
+</html>
